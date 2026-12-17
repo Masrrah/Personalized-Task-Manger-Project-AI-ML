@@ -1,0 +1,4 @@
+Duration Baseline Comparison (MAE minutes)
+Your Model (Ensemble): 33.66
+Mean baseline        : 33.16
+Median baseline      : 31.62
